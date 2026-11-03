@@ -1,6 +1,6 @@
 [package]
 name        = "libusb-sys"
-version     = "0.1.1"
+version     = "0.1.2"
 description = "Bindings over libusb-1.0, the userspace USB library: the session, the device list and what a device reports about itself, the descriptors, the device handle with its configurations and interfaces, the three synchronous transfers and the error strings, one declaration per C entry point."
 license     = "Apache-2.0"
 
@@ -25,7 +25,7 @@ wraps       = "libusb-1.0"
 tags        = ["ffi", "usb", "libusb", "device", "hardware", "bindings"]
 repository  = "https://github.com/novolang/libusb-sys"
 maintainers = ["novo-lang"]
-novo        = ">= 0.8.9"
+novo        = ">= 0.23.0"
 
 [docs.pages]
 "README.md" = "The C entry points of libusb-1.0, one novo-lang declaration each"
