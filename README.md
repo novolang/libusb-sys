@@ -98,7 +98,7 @@ fn main() [io, ffi]
     while i < n
         let dev = ptr.read_word(devs + i * 8)
         // The descriptor is cached, so this sends no request to the device.
-        let _ = libusb.libusb_get_device_descriptor(dev, desc)
+        libusb.libusb_get_device_descriptor(dev, desc)
         // Bytes 8 and 9 are the vendor, and 10 and 11 the product.  On a
         // little-endian machine the low byte comes first.
         let vendor = ptr.load_u8(desc + 8) + ptr.load_u8(desc + 9) * 256

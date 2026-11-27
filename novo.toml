@@ -1,6 +1,6 @@
 [package]
 name        = "libusb-sys"
-version     = "0.1.2"
+version     = "0.1.3"
 description = "Bindings over libusb-1.0, the userspace USB library: the session, the device list and what a device reports about itself, the descriptors, the device handle with its configurations and interfaces, the three synchronous transfers and the error strings, one declaration per C entry point."
 license     = "Apache-2.0"
 
