@@ -14,6 +14,10 @@ stability   = "experimental"
 # a function in libusb-1.0.
 layer       = "sys"
 
+# The declarations bind a library of the host, so the package is code for
+# a host and a project at the embedded tier does not hold it.
+host_only   = true
+
 category    = "bindings"
 
 # The one C library.  The name the loader resolves is `libusb-1.0`, and
